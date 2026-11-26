@@ -4,8 +4,7 @@ export default function Footer() {
  return (
     <footer className="mt-auto bg-utama p-6 text-center text-latar">
      <p>&copy; {tahun} Fairuz Kanza Amira. Dibuat dengan Next.js di Kelas
-Industri UBIG.
-     </p>
+Industri UBIG.</p>
     </footer>
   );
 }

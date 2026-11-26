@@ -5,8 +5,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+variable: "--font-sans",
+subsets: ["latin"],
 });
 
 const geistMono = Geist_Mono({
@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "Fairuz Kanza Amira/ Portofolio",
+    default: "Fairuz Kanza Amira / Portofolio",
     template: "%s | Fairuz Kanza Amira",
   },
   description: "portofolio Fairuz Kanza Amira, siswa SMK calon Junior Web Developer di kelas Industri UBIG",
@@ -29,7 +29,7 @@ export default function RootLayout({ children }) {
       lang="id"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-latar dark:bg-gray-900 text-gray-800 dark:text-gray-100">
+      <body className="min-h-full flex flex-col bg-background text-foreground">
         <Navbar />
         {children}
         <Footer />
